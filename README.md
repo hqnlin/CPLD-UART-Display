@@ -4,7 +4,7 @@
 
 A remote display board that receives a number over a serial cable and shows it on two 7-segment displays. All of the receiving and decoding is done in **digital logic on a CPLD**, not on a microcontroller.
 
-It was built as part of my [pulse oximeter project](https://github.com/hqnlin/pulse-oximeter-code), where it shows the SpO₂ reading sent from the STM32. This was a team build. My main parts were the **clock divider** and the **7-segment decoder**.
+It was built as part of my [pulse oximeter project](https://github.com/hqnlin/STM32-Pulse-Oximeter), where it shows the SpO₂ reading sent from the STM32. This was a team build. My main parts were the **clock divider** and the **7-segment decoder**.
 
 <p align="center">
   <img src="images/display_working.jpg" alt="Finished display board showing a number" width="420">
